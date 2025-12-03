@@ -1,0 +1,475 @@
+/*---> [Content - 4] |------------------------------*/
+
+    /*-id-------------------------------------------*/
+    #header {
+        position: relative;
+        width: 100%;
+        height: 90vw;
+        background-image: url(/_image/header/decor/background.svg);
+        background-position: 50% 0%;
+        background-repeat: no-repeat;
+        background-size: 100% auto;
+        z-index: 1;
+    }
+
+    #header-top {
+        position: absolute;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding-left: 10%;
+        padding-right: 10%;
+        width: 100%;
+        height: 9vw;
+        box-sizing: border-box;
+        z-index: 2;
+    }
+    #header-glass {
+        position: absolute;
+        bottom: 10%;
+        width: 100%;
+        height: calc(44vw - 10%);
+        background-color: rgb(255, 255, 255, 0.3);
+    }
+
+    #header-bottom {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        bottom: 0%;
+        width: 100%;
+        height: 44vw;
+        background-image: url(/_image/header/decor/background_white.svg);
+        background-position: 50% 100%;
+        background-repeat: no-repeat;
+        background-size: 100% auto;
+        z-index: 2;
+    }
+    
+    #header-light {
+        position: absolute;
+        bottom: 0%;
+        width: 100%;
+        height: 10%;
+        background-image: url(/_image/header/decor/background_white.svg);
+        background-position: 50% 100%;
+        background-repeat: no-repeat;
+        background-size: 100% auto;
+        filter: drop-shadow(0 0 35px #3fa4dc);
+    }
+    /*----------------------------------------------*/
+
+    /*-class----------------------------------------*/
+    .header-top-logo {
+        width: 30%;
+        height: 45%;
+        background-image: url(/_image/CyberCore/logo_white.svg);
+        background-position: 0% 50%;
+        background-repeat: no-repeat;
+        background-size: auto auto;
+    }
+    .header-top-link {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 27%;
+        height: 45%;
+        cursor: pointer;
+    }
+        .header-top-link-all {
+            position: relative;
+            padding-top: 2%;
+            font-family: "Roboto",sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 1.3vw;
+            color: #ffffff;
+            text-decoration: none;
+        }
+        .header-top-link-all::after {
+            position: absolute;
+            left: 50%;
+            bottom: -12%;
+            content: "";
+            width: 0%;
+            height: 6.5%;
+            border-radius: 100px;
+            background-color: #ffffff;
+            transition: 0.2s ease-in-out;
+        }
+        .header-top-link-all:hover::after {
+            left: 10%;
+            width: 80%;
+        }
+    .header-top-account {
+        display: flex;
+        justify-content: end;
+        align-items: center;
+        width: 30%;
+        height: 45%;
+        cursor: pointer;
+        text-decoration: none;
+    }
+        .header-top-account-button {
+            position: relative;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            width: 50%;
+            height: 70%;
+            border-radius: 100px;
+            background-image: linear-gradient(to right, #3fa4dc 0%, #1c489f 100%);
+            transition: 0.3s ease-in-out;
+        }
+        .header-top-account-button:hover {
+            margin-right: 2.5%;
+            width: 45%;
+            height: 65%;
+            box-shadow: 0 0 1.5vw #3fa4dc;
+            transition: 0.3s;
+        }
+        .header-top-account-button-text {
+            padding-top: 1%;
+            font-family: "Roboto",sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 1.3vw;
+            color: #ffffff;
+        }
+        .header-top-account-button-icon {
+            margin-left: 3.5%;
+            width: 12%;
+            height: 100%;
+            background-image: url(/_image/header/icon/arrow_right.svg);
+            background-position: 50% 50%;
+            background-repeat: no-repeat;
+            background-size: 100% auto;
+        }
+    
+    .header-bottom-content {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-top: 10%;
+        width: 100%;
+        height: 55%;
+    }
+        .header-bottom-content-left {
+            display: flex;
+            flex-direction: column;
+            width: 35%;
+            height: 100%;
+        }
+            .header-bottom-content-left-top {
+                display: flex;
+                flex-direction: row;
+                margin-top: 20%;
+                width: 100%;
+                height: 15%;
+            }
+                .header-bottom-content-left-top-circle {
+                    position: relative;
+                    margin-left: 9%;
+                    width: 10.5%;
+                    height: 100%;
+                    border-radius: 100px;
+                    background-image: linear-gradient(to top right, #1c489f 0%, #3fa4dc 100%);
+                }
+                .header-bottom-content-left-top-circle::after {
+                    position: absolute;
+                    content: "";
+                    width: 100%;
+                    height: 100%;
+                    background-image: url(/_image/header/icon/arrow_top_right.svg);
+                    background-position: 50% 50%;
+                    background-repeat: no-repeat;
+                    background-size: 25% auto;
+                }
+                .header-bottom-content-left-top-triangle {
+                    margin-left: 2%;
+                    width: 12%;
+                    height: 100%;
+                    background-image: url(/_image/header/decor/content_left_1.svg);
+                    background-position: 0% 50%;
+                    background-repeat: no-repeat;
+                    background-size: auto 100%;
+                }
+            .header-bottom-content-left-text {
+                margin-left: 5%;
+                padding-top: 4.5%;
+                padding-bottom: 5%;
+                width: 90%;
+                font-family: "Roboto",sans-serif;
+                font-weight: 400;
+                font-style: normal;
+                font-size: 1.2vw;
+                color: #1d2449;
+            }
+                .header-bottom-content-left-text span {
+                    color: #3fa4dc;
+                }
+            .header-bottom-content-left-button {
+                display: flex;
+                flex-direction: row;
+                width: 100%;
+                cursor: pointer;
+                text-decoration: none;
+            }
+                .header-bottom-content-left-button-text {
+                    margin-left: 45%;
+                    font-family: "Roboto",sans-serif;
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 1.2vw;
+                    color: #1d2449;
+                }
+                .header-bottom-content-left-button-icon {
+                    margin-left: 2%;
+                    width: 4%;
+                    background-image: url(/_image/header/icon/arrow_right_darkblue.svg);
+                    background-position: 50% 50%;
+                    background-repeat: no-repeat;
+                    background-size: 100% auto;
+                }
+        .header-bottom-content-center {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 30%;
+            height: 100%;
+        }
+            .header-bottom-content-center-button {
+                position: absolute;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+                top: -11%;
+                width: 70%;
+                height: 20%;
+                border-radius: 100px;
+                background-image: linear-gradient(to right, #ffffff 0%, #3fa4dc 100%);
+                z-index: 1;
+                cursor: pointer;
+                transition: 0.3s ease-in-out;
+            }
+            .header-bottom-content-center-button:hover {
+                margin-top: 1%;
+                width: 75%;
+                height: 18%;
+                transition: 0.3s;
+            }
+                .header-bottom-content-center-button-text {
+                    padding-top: 1%;
+                    font-family: "Roboto",sans-serif;
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 2vw;
+                    color: #1d2449;
+                    text-decoration: none;
+                }
+                .header-bottom-content-center-button-icon {
+                    margin-left: 4.5%;
+                    width: 12%;
+                    height: 100%;
+                    background-image: url(/_image/header/icon/arrow_right_darkblue.svg);
+                    background-position: 50% 50%;
+                    background-repeat: no-repeat;
+                    background-size: 100% auto;
+                }
+            .header-bottom-content-center-text-1 {
+                margin-top: 12%;
+                width: 80%;
+                font-family: "Roboto",sans-serif;
+                font-weight: 400;
+                font-style: normal;
+                font-size: 1.6vw;
+                color: #ffffff;
+                text-align: justify;
+            }
+            .header-bottom-content-center-text-2 {
+                width: 80%;
+                font-family: "Roboto",sans-serif;
+                font-weight: 400;
+                font-style: normal;
+                font-size: 1.6vw;
+                color: #ffffff;
+                text-align: center;
+            }
+        .header-bottom-content-right {
+            display: flex;
+            flex-direction: column;
+            align-items: end;
+            width: 35%;
+            height: 100%;
+        }
+            .header-bottom-content-right-top {
+                position: relative;
+                margin-top: 10%;
+                margin-right: 7%;
+                width: 75%;
+                height: 17.5%;
+                background-image: url(/_image/header/decor/content_right_1.svg);
+                background-repeat: no-repeat;
+                background-position: 100% 100%;
+            }
+                .header-bottom-content-right-top::after {
+                    content: "Tổng số lượt bán";
+                    position: absolute;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    width: 55%;
+                    height: 80%;
+                    border-radius: 100px;
+                    background-image: linear-gradient(to right, #1c489f 0%, #3fa4dc 100%);
+                    font-family: "Roboto",sans-serif;
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 1.2vw;
+                    color: #ffffff;
+                    text-decoration: none;
+                }
+            .header-bottom-content-right-center {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+                margin-right: 5%;
+                width: 80%;
+                height: 50%;
+            }
+                .header-bottom-content-right-center-number {
+                    width: 60%;
+                    height: 100%;
+                    background-image: url(/_image/header/decor/content_right_2.svg);
+                    background-position: 50% 50%;
+                    background-repeat: no-repeat;
+                    background-size: 100% auto;
+                }
+                .header-bottom-content-right-center-text {
+                    padding-top: 7%;
+                    width: 35%;
+                    font-family: "Roboto",sans-serif;
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 1.25vw;
+                    color: #1d2449;
+                }
+                .header-bottom-content-right-center-text span {
+                    color: #4689c8;
+                }
+            .header-bottom-content-right-bottom {
+                margin-right: 45%;
+                width: 37%;
+                height: 15%;
+            }
+                .header-bottom-content-right-bottom-line{
+                    width: 100%;
+                    height: 7%;
+                    background-image: url(/_image/header/decor/content_right_3.svg);
+                    background-position: 50% 50%;
+                    background-repeat: no-repeat;
+                    background-size: 100% auto;
+                }
+                .header-bottom-content-right-bottom-button {
+                    width: 100%;
+                    height: 80%;
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: space-between;
+                    align-items: center;
+                    cursor: pointer;
+                    text-decoration: none;
+                }
+                    .header-bottom-content-right-bottom-button-text {
+                        width: 88%;
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 400;
+                        font-style: normal;
+                        font-size: 1.2vw;
+                        color: #1d2449;;
+                    }
+                    .header-bottom-content-right-bottom-button-icon {
+                        width: 10%;
+                        height: 100%;
+                        background-image: url(/_image/header/icon/arrow_right_darkblue.svg);
+                        background-position: 50% 50%;
+                        background-repeat: no-repeat;
+                        background-size: 100% auto;
+                    }
+    .header-bottom-navigation {
+        position: absolute;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        align-items: center;
+        bottom: 8%;
+        width: 92%;
+        height: 8%;
+        border-radius: 100px;
+        background-image: linear-gradient(to right, #3fa4dc 0%, #1c489f 100%);
+    }
+        .header-bottom-navigation-all {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            font-family: "Roboto",sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 1.3vw;
+            color: #ffffff;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        .header-bottom-navigation-all::after {
+            position: absolute;
+            left: 50%;
+            bottom: -12%;
+            content: "";
+            width: 0%;
+            height: 6.5%;
+            border-radius: 100px;
+            background-color: #ffffff;
+            transition: 0.2s ease-in-out;
+        }
+        .header-bottom-navigation-all:hover::after {
+            left: 10%;
+            width: 80%;
+        }
+        .header-bottom-navigation-all::before {
+            position: absolute;
+            top: -200%;
+            content: "Mở trang ↗";
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 7vw;
+            height: 105%;
+            font-family: "Roboto",sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 0.9vw;
+            color: #1d2449;
+            border-radius: 100px;
+            padding-bottom: 3%;
+            box-sizing: border-box;
+            background-image: linear-gradient(to left, rgb(63, 164, 220, 0.3) 0%, rgb(28, 72, 159, 0.3) 100%);
+            opacity: 0;
+            transition: 0.2s;
+            visibility: hidden;
+        }
+        .header-bottom-navigation-all:hover::before{
+            opacity: 1;
+            transition: 0.2s;
+            visibility: visible;
+        }
+
+    /*----------------------------------------------*/
+
+/*--------------------------------------------------*/

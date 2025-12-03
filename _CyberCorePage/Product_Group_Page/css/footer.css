@@ -1,0 +1,430 @@
+/*---> [Footer] |-----------------------------------*/
+
+    /*-id-------------------------------------------*/
+    #footer {
+        line-height: normal;
+    }
+    /*----------------------------------------------*/
+
+    /*-class----------------------------------------*/
+    .footer-top {
+        width: 100%;
+        height: 7vw;
+        background-image: linear-gradient(to right, #3fa4dc 0%, #1c489f 100%);
+        opacity: 30%;
+    }
+    .footer-content {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        height:28vw;
+        background-image: linear-gradient(to right, #3fa4dc 0%, #1c489f 100%);
+    }
+        .footer-content-left {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            width: 30%;
+            height: 100%;
+        }
+            .footer-content-left-main {
+                position: absolute;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                padding-left: 7%;
+                padding-right: 7%;
+                bottom: -7%;
+                width: 70%;
+                height: 120%;
+                border: 1px solid rgb(28, 72, 159, 0.3);
+                box-sizing: border-box;
+                border-radius: 2vw;
+                filter: drop-shadow(0vw 0vw 0.8vw #1c489f);
+                backdrop-filter: blur(5px);
+                box-sizing: border-box;
+                background-image: linear-gradient(to bottom, rgb(63, 164, 220, 0.3) 0%, rgb(28, 72, 159, 0.3) 100%);
+                z-index: 2;
+            }
+                .footer-content-left-main-logo1 {
+                    margin-top: 10%;
+                    width: 100%;
+                    height: 11%;
+                    background-image: url(/_image/CyberCore/logo_white.svg);
+                    background-position: 0% 50%;
+                    background-repeat: no-repeat;
+                    background-size: auto 100%;
+                }
+                .footer-content-left-main-logo2 {
+                    margin-top: 7%;
+                    width: 100%;
+                    height: 9%;
+                    background-image: url(/_image/CyberCore/logo_itc_white.svg);
+                    background-position: 0% 50%;
+                    background-repeat: no-repeat;
+                    background-size: auto 100%;
+                }
+                .footer-content-left-main-media {
+                    margin-top: 35%;
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: space-between;
+                    padding-left: 5%;
+                    padding-right: 5%;
+                    width: 100%;
+                    height: 10%;
+                    box-sizing: border-box;
+                }
+                    .footer-content-left-main-media-all {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        width: 20%;
+                        height: 86%;
+                        border-radius: 0.8vw;
+                        filter: drop-shadow(0 0 0.5vw rgb(28, 72, 159, 0.8));
+                        transition: 0.2s;
+                        overflow: hidden;
+                        cursor: pointer;
+                    }
+                    .footer-content-left-main-media-all:hover {
+                        border-radius: 5vw;
+                        filter: drop-shadow(0 0 0.5vw rgb(28, 72, 159, 1));
+                        transition: 0.3s;
+                    }
+                    .footer-content-left-main-media-all img {
+                        width: 105%;
+                        height: auto;
+                    }
+                .footer-content-left-main-line {
+                    margin-top: 5%;
+                    margin-left: 25%;
+                    width: 50%;
+                    height: 0.3%;
+                    border-radius: 100px;
+                    background-color: #ffffff;
+                }
+                .footer-content-left-main-text {
+                    position: absolute;
+                    bottom: 7%;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: end;
+                    width: 80%;
+                }
+                    .footer-content-left-main-text-header {
+                        width: 100%;
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 700;
+                        font-style: normal;
+                        color: #ffffff;
+                        font-size: 1vw;
+                        text-align: center;
+                        opacity: 70%;
+                    }
+                    .footer-content-left-main-text-phone {
+                        margin-top: 0.45vw;
+                        display: flex;
+                        flex-direction: row;
+                        width: 100%;
+                    }
+                        .footer-content-left-main-text-phone-icon {
+                            width: 4%;
+                            margin-right: 2%;
+                            background-image: url(/_image/footer/icon/phone.svg);
+                            background-position: 50% 50%;
+                            background-repeat: no-repeat;
+                            background-size: 100% auto;
+                            opacity: 50%;
+                        }
+                        .footer-content-left-main-text-phone-text {
+                            font-family: "Roboto",sans-serif;
+                            font-weight: 400;
+                            font-style: normal;
+                            color: #ffffff;
+                            font-size: 0.8vw;
+                            opacity: 50%;
+                        }
+                    .footer-content-left-main-text-email {
+                        margin-top: 0.35vw;
+                        display: flex;
+                        flex-direction: row;
+                        width: 100%;
+                    }
+                        .footer-content-left-main-text-email-icon {
+                            width: 4%;
+                            margin-right: 2%;
+                            background-image: url(/_image/footer/icon/email.svg);
+                            background-position: 50% 50%;
+                            background-repeat: no-repeat;
+                            background-size: 100% auto;
+                            opacity: 50%;
+                        }
+                        .footer-content-left-main-text-email-text {
+                            font-family: "Roboto",sans-serif;
+                            font-weight: 400;
+                            font-style: normal;
+                            color: #ffffff;
+                            font-size: 0.8vw;
+                            opacity: 50%;
+                        }
+                    .footer-content-left-main-text-location {
+                        margin-top: 0.35vw;
+                        display: flex;
+                        flex-direction: column;
+                        width: 100%;
+                    }
+                        .footer-content-left-main-text-location-line1 {
+                            display: flex;
+                            flex-direction: row;
+                            width: 100%;
+                        }
+                            .footer-content-left-main-text-location-line1-icon {
+                                width: 3%;
+                                margin-right: 3%;
+                                background-image: url(/_image/footer/icon/location.svg);
+                                background-position: 50% 50%;
+                                background-repeat: no-repeat;
+                                background-size: 100% auto;
+                                opacity: 50%;
+                            }
+                            .footer-content-left-main-text-location-line1-text {
+                                font-family: "Roboto",sans-serif;
+                                font-weight: 400;
+                                font-style: normal;
+                                color: #ffffff;
+                                font-size: 0.8vw;
+                                opacity: 50%;
+                            }
+                        .footer-content-left-main-text-location-line2 {
+                            margin-left: 6%;
+                            font-family: "Roboto",sans-serif;
+                            font-weight: 400;
+                            font-style: normal;
+                            color: #ffffff;
+                            font-size: 0.8vw;
+                            opacity: 50%;
+                        }
+        .footer-content-center {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 40%;
+            height: 100%;
+        }
+            .footer-content-center-row1 {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                width: 100%;
+            }
+                .footer-content-center-row1-left {
+                    display: flex;
+                    flex-direction: column;
+                    width: 50%;
+                }
+                    .footer-content-center-row1-left-header {
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 700;
+                        font-style: normal;
+                        color: #ffffff;
+                        font-size: 1.5vw;
+                    }
+                    .footer-content-center-row1-left-line {
+                        margin-top: 0.6vw;
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 400;
+                        font-style: normal;
+                        color: #ffffff;
+                        font-size: 1vw;
+                        text-decoration: none;
+                        cursor: pointer;
+                    }
+                .footer-content-center-row1-right {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: end;
+                    width: 50%;
+                }
+                    .footer-content-center-row1-right-header {
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 700;
+                        font-style: normal;
+                        color: #ffffff;
+                        font-size: 1.5vw;
+                    }
+                    .footer-content-center-row1-right-line {
+                        margin-top: 0.6vw;
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 400;
+                        font-style: normal;
+                        color: #ffffff;
+                        font-size: 1vw;
+                        text-decoration: none;
+                        cursor: pointer;
+                    }
+            .footer-content-center-row2 {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                margin-top: 5%;
+                width: 100%;
+                height: 20%;
+            }
+                .footer-content-center-row2-left {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: end;
+                    width: 30%;
+                    height: 100%;
+                }
+                .footer-content-center-row2-left-confirm {
+                    width: 100%;
+                    height: 56%;
+                    border-radius: 0.7vw;
+                    background-image: url(/_image/footer/logo_media_pay/check.png);
+                    background-position: 50% 50%;
+                    background-repeat: no-repeat;
+                    background-size: 80% auto;
+                    background-color: #ffffff;
+                    cursor: pointer;
+                }
+                .footer-content-center-row2-right {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: end;
+                }
+                    .footer-content-center-row2-right-header {
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 700;
+                        font-style: normal;
+                        color: #ffffff;
+                        font-size: 1.5vw;
+                    }
+                    .footer-content-center-row2-right-method {
+                        display: flex;
+                        flex-direction: row;
+                        justify-content: space-between;
+                        margin-top: 3%;
+                        width: 100%;
+                        height: 100%;
+                    }
+                        .footer-content-center-row2-right-method-1 {
+                            width: 30%;
+                            height: 100%;
+                            border-radius: 0.7vw;
+                            background-image: url(/_image/footer/logo_media_pay/momo.png);
+                            background-position: 50% 50%;
+                            background-repeat: no-repeat;
+                            background-size: 105% auto;
+                            cursor: pointer;
+                        }
+                        .footer-content-center-row2-right-method-2 {
+                            width: 30%;
+                            height: 100%;
+                            border-radius: 0.7vw;
+                            background-color: #ffffff;
+                            background-image: url(/_image/footer/logo_media_pay/vnpay.png);
+                            background-position: 50% 50%;
+                            background-repeat: no-repeat;
+                            background-size: 105% auto;
+                            cursor: pointer;
+                        }
+                        .footer-content-center-row2-right-method-3 {
+                            width: 30%;
+                            height: 100%;
+                            border-radius: 0.7vw;
+                            background-color: #ffffff;
+                            background-image: url(/_image/footer/logo_media_pay/paypal.png);
+                            background-position: 50% 50%;
+                            background-repeat: no-repeat;
+                            background-size: 105% auto;
+                            cursor: pointer;
+                        }
+        .footer-content-right {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 30%;
+            height: 100%;
+        }
+            .footer-content-right-button {
+                position: relative;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+                width: 50%;
+                height: 12%;
+                border-radius: 100px;
+                background-image: linear-gradient(to right, #ffffff 0%, #3fa4dc 100%);
+                cursor: pointer;
+                transition: 0.3s;
+                text-decoration: none;
+            }
+            .footer-content-right-button:hover {
+                box-shadow: 0 0.5vw 1vw rgb(63, 164, 220, 0.5);
+                margin-bottom: 3%;
+            }
+                .footer-content-right-button-text {
+                    font-family: "Roboto",sans-serif;
+                    font-weight: 400;
+                    font-style: normal;
+                    color: #1d2449;
+                    font-size: 1.2vw;
+                }
+                .footer-content-right-button-icon {
+                    margin-left: 4%;
+                    width: 10%;
+                    height: 40%;
+                    background-image: url(/_image/footer/icon/arrow_up.svg);
+                    background-position: 50% 50%;
+                    background-repeat: no-repeat;
+                    background-size: auto 100%;
+                }
+    .footer-line {
+        width: 100%;
+        height: 0.5vw;
+        background-color: #141a39;
+    }
+    .footer-bottom {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 3vw;
+        background-color: #1d2449;
+    }
+        .footer-bottom-copyright {
+            font-family: "Roboto",sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            color: #ffffff;
+            font-size: 1vw;
+            opacity: 30%;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        .footer-bottom-dot {
+            margin-left: 1%;
+            margin-right: 1%;
+            width: 0.3%;
+            height: 10%;
+            border-radius: 50%;
+            background-color: #ffffff;
+            opacity: 30%;
+        }
+        .footer-bottom-privacy {
+            font-family: "Roboto",sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            color: #ffffff;
+            font-size: 1vw;
+            opacity: 30%;
+            text-decoration: none;
+            cursor: pointer;
+        }
+    /*----------------------------------------------*/
+
+/*--------------------------------------------------*/

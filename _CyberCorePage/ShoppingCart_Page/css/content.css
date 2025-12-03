@@ -1,0 +1,280 @@
+/*Trong file này chứa toàn bộ code CSS liên quan đến phần làm*/
+
+/*--->>> [Content] |--------------------------------*/
+
+    /*-id-------------------------------------------*/
+    #content {
+        font-family: 'Roboto', sans-serif;
+        background-color: #fff;
+        margin: 0;
+        padding: 0;
+        color: #333;
+    }
+    /*----------------------------------------------*/
+    
+    /*-class----------------------------------------*/
+    header {
+    background-color: #1c489f;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    }
+    header h1 {
+    margin: 0;
+    font-size: 24px;
+    }
+    header p {
+    margin: 5px 0;
+    font-size: 16px;
+    }
+    main {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    }
+    .giohang-tong {
+    flex: 0 0 60%;
+    }
+    .giohang-hang {
+    display: grid;
+    grid-template-columns: 80px 1fr 140px 140px 60px;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    }
+
+    .giohang-hinh img {
+    width: 60px;
+    height: auto;
+    border-radius: 4px;
+    }
+    .giohang-tieude {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 6px;
+    }
+    .giohang-mota {
+    font-size: 13px;
+    color: #1c489f;
+    }
+    .giohang-thuonghieu {
+    font-size: 12px;
+    color: #1c489f;
+    margin-top: 4px;
+    }
+    .giohang-khoisl {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    }
+    .giohang-soluong {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    }
+    .giohang-soluong button {
+    background: #1c489f;
+    color: #fff;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    }
+    .giohang-soluong button:hover {
+    background: #3fa4dc;
+    }
+    .giohang-soluong span {
+    font-weight: bold;
+    min-width: 20px;
+    text-align: center;
+    }
+    .giohang-conlai {
+    font-size: 12px;
+    color: #1c489f;
+    }
+    .giohang-tonggia {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    }
+    .giohang-dongia {
+    font-size: 13px;
+    color: #1c489f;
+    }
+    .giohang-thanhtien {
+    font-weight: bold;
+    font-size: 14px;
+    }
+    .giohang-xoa button {
+    background: #1c489f;
+    color: #fff;
+    border: none;
+    padding: 6px;
+    border-radius: 4px;
+    cursor: pointer;
+    }
+    .giohang-xoa button:hover {
+    background: #3fa4dc;
+    }
+    .hoadon-khung {  
+    padding: 30px;      
+    background-color: #ffffff;
+    max-width: 600px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    }
+    .hoadon {
+    flex: 0 0 40%;
+    background-color: #fff;
+    padding: 20px;
+    }
+
+    .hoadon h3 {
+    text-align: center;
+    margin-top: 0;
+    font-size: 28px;
+    }
+    .hoadon p {
+    margin: 8px 0;
+    font-size: 14px;
+    }
+    .hoadon button {
+    margin-top: 10px;
+    background: #1c489f;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    }
+    .hoadon button:hover {
+    background: #3fa4dc;
+    }
+    .hoadon-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    table-layout: fixed;
+    }
+
+    .hoadon-table th,
+    .hoadon-table td {
+    border: 1px solid #fff;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+    }
+
+    .hoadon-table th {
+    font-weight: bold;
+    }
+    .hoadon-table td:nth-child(1) {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    }
+    .hoadon-table th:nth-child(1),
+    .hoadon-table td:nth-child(1) {
+    width: 40%; /* Tên sản phẩm */
+    }
+
+    .hoadon-table th:nth-child(2),
+    .hoadon-table td:nth-child(2) {
+    width: 15%; /* Số lượng */
+    }
+
+    .hoadon-table th:nth-child(3),
+    .hoadon-table td:nth-child(3) {
+    width: 20%; /* Đơn giá */
+    }
+
+    .hoadon-table th:nth-child(4),
+    .hoadon-table td:nth-child(4) {
+    width: 25%; /* Thành tiền */
+    }
+    .hoadon-tuychon {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+    }
+
+    .hoadon-tuychon label {
+    font-weight: bold;
+    font-size: 14px;
+    }
+
+    .hoadon-tuychon select,
+    .hoadon-tuychon input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+    }
+
+    .hoadon-tongchiphi {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    }
+
+    .dongchiphi {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    }
+
+    .tongcuoi {
+    font-size: 18px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+    }
+    @keyframes fadeInScale {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    }
+    .hidden {
+    display: none;
+    }
+    .giohang-hinh {
+    position: relative;
+    }
+    .chinhhang {
+    position: absolute;
+    top: -6px;
+    left: -6px;
+    background: linear-gradient(135deg, #ff5722, #e64a19);
+    color: #fff;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 4px 6px;
+    border-radius: 0 0 6px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    z-index: 1;
+    transform: rotate(-5deg);
+    }
+    /*----------------------------------------------*/
+
+/*--------------------------------------------------*/

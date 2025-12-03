@@ -1,0 +1,34 @@
+/*Trong file này chứa toàn bộ code CSS liên quan đến phần làm*/
+
+/*--->>> [Content] |--------------------------------*/
+
+    /*-id-------------------------------------------*/
+    #content {
+        font-family: "Roboto", sans-serif;
+        background-color: #ffffff;
+        color: #1d2449;
+    }
+    /*----------------------------------------------*/
+    
+    /*-class----------------------------------------*/
+    .tab-link {
+            transition: all 0.3s ease;
+        }
+
+    .tab-link.active {
+            border-color: #3b82f6;
+            color: #3b82f6;
+            font-weight: 600;
+        }
+
+    .text-main-title {
+            color: #1d2449;
+        }
+
+    .btn-gradient {
+            background: linear-gradient(to right, #3fa4dc, #4689c8, #1c489f);
+            box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.4), 0 2px 4px -2px rgba(59, 130, 246, 0.4);
+        }
+    /*----------------------------------------------*/
+
+/*--------------------------------------------------*/

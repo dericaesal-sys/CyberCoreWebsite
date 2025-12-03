@@ -1,0 +1,217 @@
+/*---> [Content - 4] |------------------------------*/
+
+    /*-id-------------------------------------------*/
+    #content-4-sup-top {
+        width: 100%;
+        height: 10vw;
+    }
+    #content-4 {
+        position: relative;
+        width: 100%;
+        height: 30vw;
+    }
+    /*----------------------------------------------*/
+
+    /*-class----------------------------------------*/
+    .content-4-topline {
+        margin-bottom: 1vw;
+        width: 100%;
+        height: 1.1vw;
+        background-image: url(/_image/content_4/decor/line_1.svg);
+        background-position: 50% 50%;
+        background-repeat: no-repeat;
+        background-size: auto 100%;
+    }
+    .content-4-main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 100%;
+        height: calc(100% - 2.2vw);
+        padding-left: 10%;
+        padding-right: 10%;
+        box-sizing: border-box;
+    }
+        .content-4-main-row {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: end;
+            width: 100%;
+            height: 32%;
+        }
+            .content-4-main-row-brand1 {
+                position: relative;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 22%;
+                height: 100%;
+                border-radius: 1.5vw;
+                background-image: linear-gradient(to left, #3fa4dc 0%, #1c489f 100%);
+                transition: 0.3s;
+            }
+            .content-4-main-row-brand1:hover {
+                box-shadow: 0 0 1.5vw #3fa4dc;
+                transition: 0.3s;
+            }
+            .content-4-main-row-brand1::after {
+                position: absolute;
+                content: "";
+                width: 100%;
+                height: 100%;
+                border-radius: 1.3vw;
+                background-image: linear-gradient(to right, #3fa4dc 0%, #1c489f 100%);
+                z-index: 1;
+                opacity: 1;
+                transition: 0.3s ease-in-out;
+            }
+            .content-4-main-row-brand1:hover::after {
+                opacity: 0;
+                transition: 0.3s ease-in-out;
+            }
+                .content-4-main-row-brand1-note {
+                    position: absolute;
+                    bottom: -5.5%;
+                    width: 37%;
+                    height: 11%;
+                    border-radius: 100px;
+                    background-color: #ffffff;
+                    z-index: 3;
+                    opacity: 0;
+                    visibility: hidden;
+                }
+                .content-4-main-row-brand1:hover .content-4-main-row-brand1-note {
+                    opacity: 1;
+                    visibility: visible;
+                    transition: 0.2s;
+                }
+                .content-4-main-row-brand1-note::after {
+                    position: absolute;
+                    content: "";
+                    width: 100%;
+                    height: 100%;
+                    background-image: url(/_image/content_4/icon/arrow_right_darkblue.svg);
+                    background-position: 50% 50%;
+                    background-repeat: no-repeat;
+                    background-size: auto 40%;
+                }
+                .content-4-main-row-brand1-img-1 {
+                    position: absolute;
+                    width: 75%;
+                    height: auto;
+                    z-index: 2;
+                }
+            .content-4-main-row-brand2 {
+                position: relative;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 22%;
+                height: 100%;
+                border: 1px solid #3fa4dc;
+                box-sizing: border-box;
+                border-radius: 1.5vw;
+                background-color: #ffffff;
+                transition: 0.3s;
+            }
+            .content-4-main-row-brand2:hover {
+                box-shadow: 0 0 1.5vw #3fa4dc;
+                transition: 0.3s;
+                opacity: 1;
+            }
+            .content-4-main-row-brand2::after {
+                position: absolute;
+                content: "";
+                width: 100%;
+                height: 100%;
+                border-radius: 1.2vw;
+                background-color: #ffffff;
+                z-index: 1;
+                opacity: 1;
+                transition: 0.3s ease-in-out;
+            }
+            .content-4-main-row-brand2:hover::after {
+                opacity: 0;
+                transition: 0.3s ease-in-out;
+            }
+                .content-4-main-row-brand2-note {
+                    position: absolute;
+                    bottom: -5.5%;
+                    width: 37%;
+                    height: 11%;
+                    border-radius: 100px;
+                    background-image: linear-gradient(to left, rgb(63, 164, 220) 0%, rgb(28, 72, 159) 100%);
+                    z-index: 3;
+                    opacity: 0;
+                    visibility: hidden;
+                }
+                .content-4-main-row-brand2:hover .content-4-main-row-brand2-note {
+                    opacity: 1;
+                    visibility: visible;
+                    transition: 0.2s;
+                }
+                .content-4-main-row-brand2-note::after {
+                    position: absolute;
+                    content: "";
+                    width: 100%;
+                    height: 100%;
+                    background-image: url(/_image/content_4/icon/arrow_right.svg);
+                    background-position: 50% 50%;
+                    background-repeat: no-repeat;
+                    background-size: auto 40%;
+                }
+                .content-4-main-row-brand2-img-1 {
+                    position: absolute;
+                    width: 75%;
+                    height: auto;
+                    z-index: 2;
+                }
+        .content-4-main-smallrow {
+            margin-top: 0.3vw;
+            margin-bottom: 0.3vw;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 20%;
+            opacity: 50%;
+        }
+            .content-4-main-smallrow-logo1 {
+                width: 30%;
+                height: 40%;
+                background-image: url(/_image/CyberCore/logo_gradient_2.svg);
+                background-position: 100% 50%;
+                background-repeat: no-repeat;
+                background-size: auto 100%;
+            }
+            .content-4-main-smallrow-text {
+                margin-left: 1vw;
+                margin-right: 1vw;
+                font-family: "Roboto",sans-serif;
+                font-weight: 700;
+                font-style: italic;
+                color: #1c489f;
+                font-size: 1.2vw;
+            }
+            .content-4-main-smallrow-logo2 {
+                width: 30%;
+                height: 40%;
+                background-image: url(/_image/CyberCore/logo_itc_gradient.svg);
+                background-position: 0% 50%;
+                background-repeat: no-repeat;
+                background-size: auto 100%;
+            }
+    .content-4-bottomline {
+        margin-top: 1vw;
+        width: 100%;
+        height: 1.1vw;
+        background-image: url(/_image/content_4/decor/line_2.svg);
+        background-position: 50% 50%;
+        background-repeat: no-repeat;
+        background-size: auto 100%;
+    }
+    /*----------------------------------------------*/
+
+/*--------------------------------------------------*/

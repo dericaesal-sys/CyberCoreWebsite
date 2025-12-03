@@ -1,0 +1,308 @@
+/*---> [Content - 4] |------------------------------*/
+
+    /*-id-------------------------------------------*/
+    #header-secondary {
+        position: fixed;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 9vw;
+        border-bottom: 1px solid rgb(28, 72, 159, 0.3);
+        box-sizing: border-box;
+        backdrop-filter: blur(10px);
+        background-color: rgb(28, 72, 159, 0.3);
+        z-index: 100;
+        line-height: normal;
+    }
+    #navigation-secondary {
+        position: fixed;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        top: 10.3vw;
+        right: 6.35%;
+        padding-left: 2%;
+        padding-right: 2%;
+        width: 18%;
+        height: 25vw;
+        border-radius: 1.5vw;
+        border: 1px solid rgb(28, 72, 159, 0.3);
+        box-sizing: border-box;
+        backdrop-filter: blur(10px);
+        background-color: rgb(28, 72, 159, 0.5);
+        z-index: 101;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.1s ease-in-out;
+        line-height: normal;
+    }
+    #navigation-secondary.navigation-secondary-show{
+        opacity: 1;
+        visibility: visible;
+    }
+    #sup-header {
+        width: 100%;
+        height: 9vw;
+    }
+    /*----------------------------------------------*/
+
+    /*-class----------------------------------------*/
+    .header-secondary-main {
+        display: flex;
+        flex-direction: row;
+        width: 95%;
+        height: 70%;
+        border-radius: 1.5vw;
+        background-image: linear-gradient(to right, #3fa4dc 0%, #1c489f 100%);
+        z-index: 100;
+    }
+        .header-secondary-main-logo {
+            width: 20%;
+            height: 100%;
+            background-image: url(/_image/CyberCore/logo_white.svg);
+            background-position: 50% 50%;
+            background-repeat: no-repeat;
+            background-size: 70% auto;
+        }
+        .header-secondary-main-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 80%;
+            height: 100%;
+        }
+            .header-secondary-main-content-top {
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: space-between;
+                    width: 100%;
+                    height: 50%;
+            }
+                .header-secondary-main-content-top-left {
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: space-between;
+                    align-items: center;
+                    width: 25%;
+                    height: 100%;
+                }
+                    .header-secondary-main-content-top-left-text {
+                        position: relative;
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 400;
+                        font-style: normal;
+                        font-size: 1.2vw;
+                        color: #ffffff;
+                        text-align: center;
+                        text-decoration: none;
+                        cursor: pointer;
+                    }
+                    .header-secondary-main-content-top-left-text::after {
+                        position: absolute;
+                        left: 50%;
+                        bottom: -12%;
+                        content: "";
+                        width: 0%;
+                        height: 6.5%;
+                        border-radius: 100px;
+                        background-color: #ffffff;
+                        transition: 0.2s ease-in-out;
+                    }
+                    .header-secondary-main-content-top-left-text:hover:after {
+                        left: 10%;
+                        width: 80%;
+                    }
+                .header-secondary-main-content-top-right {
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: end;
+                    width: 30%;
+                    height: 100%;
+                    padding-right: 6.5%;
+                    box-sizing: border-box;
+                }
+                    .header-secondary-main-content-top-right-cart {
+                        position: relative;
+                        width: 13.5%;
+                        height: 100%;
+                        background-image: url(/_image/header_navigation_secondary/icon/cart.svg);
+                        background-position: 100% 50%;
+                        background-repeat: no-repeat;
+                        background-size: auto 40%;
+                    }
+                    .header-secondary-main-content-top-right-cart::after {
+                        position: absolute;
+                        top: -40%;
+                        right: -90%;
+                        content: "Giỏ hàng";
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 500;
+                        font-style: normal;
+                        font-size: 0.8vw;
+                        color: #ffffff;
+                        width: 0%;
+                        height: 50%;
+                        padding-top: 2%;
+                        border-radius: 100px;
+                        box-sizing: border-box;
+                        background-image: linear-gradient(to left, #3fa4dc 0%, #1c489f 100%);
+                        opacity: 0;
+                        transition: 0.2s ease-in-out;
+                    }
+                    .header-secondary-main-content-top-right-cart:hover::after {
+                        opacity: 1;
+                        width: 240%;
+                    }
+                    .header-secondary-main-content-top-right-account {
+                        position: relative;
+                        width: 13.5%;
+                        height: 100%;
+                        background-image: url(/_image/header_navigation_secondary/icon/account.svg);
+                        background-position: 100% 50%;
+                        background-repeat: no-repeat;
+                        background-size: auto 50%;
+                    }
+                    .header-secondary-main-content-top-right-account::after {
+                        position: absolute;
+                        top: -40%;
+                        right: -90%;
+                        content: "Tài khoản";
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 500;
+                        font-style: normal;
+                        font-size: 0.8vw;
+                        color: #ffffff;
+                        width: 0%;
+                        height: 50%;
+                        padding-top: 2%;
+                        border-radius: 100px;
+                        box-sizing: border-box;
+                        background-image: linear-gradient(to left, #3fa4dc 0%, #1c489f 100%);
+                        opacity: 0;
+                        transition: 0.2s ease-in-out;
+                    }
+                    .header-secondary-main-content-top-right-account:hover::after {
+                        opacity: 1;
+                        width: 240%;
+                    }
+            .header-secondary-main-content-bottom {
+                display: flex;
+                flex-direction: row;
+                width: 100%;
+                height: 40%;
+            }
+                .header-secondary-main-content-bottom-search {
+                    display: flex;
+                    flex-direction: row;
+                    width: 89%;
+                    height: 80%;
+                    border-radius: 100px;
+                    background-color: #ffffff;
+                }
+                    .header-secondary-main-content-bottom-search-icon {
+                        width: 7%;
+                        height: 100%;
+                        background-image: url(/_image/header_navigation_secondary/icon/search.svg);
+                        background-position: 50% 50%;
+                        background-repeat: no-repeat;
+                        background-size: auto 60%;
+                    }
+                    .header-secondary-main-content-bottom-search-input {
+                        position: relative;
+                        padding: 0;
+                        width: 82.5%;
+                        height: 100%;
+                        border: none;
+                        box-sizing: border-box;
+                    }
+                    .header-secondary-main-content-bottom-search-input:focus {
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 400;
+                        font-style: normal;
+                        font-size: 1vw;
+                        color: #1d2449;
+                        outline: none;
+                    }
+                    .header-secondary-main-content-bottom-search-input::placeholder {
+                        position: absolute;
+                        bottom: 20%;
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 400;
+                        font-style: normal;
+                        color: rgb(29, 36, 73, 0.5);
+                        font-size: 1vw;
+                    }
+                    .header-secondary-main-content-bottom-search-input:focus::placeholder {
+                        opacity: 0%;
+                        transition: 0.2s;
+                    }
+                    .header-secondary-main-content-bottom-search-text {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        width: 10%;
+                        height: 100%;
+                        font-family: "Roboto",sans-serif;
+                        font-weight: 500;
+                        font-style: normal;
+                        font-size: 1vw;
+                        color: #1d2449;
+                        cursor: pointer;
+                    }
+                .header-secondary-main-content-bottom-button {
+                    margin-left: 1%;
+                    width: 5%;
+                    height: 80%;
+                    border-radius: 100px;
+                    background-color: #ffffff;
+                    background-image: url(/_image/header_navigation_secondary/icon/three_dot.svg);
+                    background-position: 50% 50%;
+                    background-repeat: no-repeat;
+                    background-size: 35% auto;
+                    cursor: pointer;
+                }
+                .header-secondary-main-content-bottom-button.close {
+                    background-image: url(/_image/header_navigation_secondary/icon/close.svg);
+                    background-position: 50% 50%;
+                    background-repeat: no-repeat;
+                    background-size: 25% auto;
+                }
+    .navigation-secondary-header {
+        margin-bottom: 2%;
+        width: 100%;
+        font-family: "Roboto",sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        font-size: 1.5vw;
+        color: #ffffff;
+        text-align: center;
+        cursor: pointer;
+        text-decoration: none;
+    }
+    .navigation-secondary-text {
+        margin-top: 3%;
+        font-family: "Roboto",sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 1vw;
+        color: #ffffff;
+        cursor: pointer;
+        transition: 0.2s ease-in-out;
+        text-decoration: none;
+    }
+    .navigation-secondary-text:hover {
+        font-weight: 600;
+        margin-left: 7.5%;
+        color: #1d2449;
+    }
+    /*----------------------------------------------*/
+
+/*--------------------------------------------------*/

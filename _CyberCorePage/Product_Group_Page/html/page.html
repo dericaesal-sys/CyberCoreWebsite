@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <title>Sản phẩm - CyberCore</title>
+        <link rel="icon" type="image/x-icon" href="/_CyberCorePage/Product_Group_Page/_image/CyberCore/favicon.svg">
+
+        <!--Trong đây chỉ chứa link đến CSS-->
+        <link rel="stylesheet" href="/_CyberCorePage/Product_Group_Page/css/CyberCore.css">
+        <link rel="stylesheet" href="/_CyberCorePage/Product_Group_Page/css/header_navigation_secondary.css">
+        <link rel="stylesheet" href="/_CyberCorePage/Product_Group_Page/css/content.css">
+        <link rel="stylesheet" href="/_CyberCorePage/Product_Group_Page/css/footer.css">
+        <!----------------------------------->
+
+        <!--Trong đây chứa các link khác của thành viên-->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://unpkg.com/lucide@latest"></script>
+        <!----------------------------------------------->
+
+    </head>
+
+    <body>
+        <div id="cybercore">
+            <div id="header-secondary">
+                    <div class="header-secondary-main">
+                        <div class="header-secondary-main-logo"></div>
+                        <div class="header-secondary-main-content">
+                            <div class="header-secondary-main-content-top">
+                                <div class="header-secondary-main-content-top-left">
+                                    <a class="header-secondary-main-content-top-left-text" href="/html/CyberCore.html">Trang chủ</a>
+                                    <a class="header-secondary-main-content-top-left-text">Giới thiệu</a>
+                                    <a class="header-secondary-main-content-top-left-text">Liên hệ</a>
+                                </div>
+                                <div class="header-secondary-main-content-top-right">
+                                    <a class="header-secondary-main-content-top-right-cart" href="/_CyberCorePage/ShoppingCart_Page/html/page.html"></a>
+                                    <a class="header-secondary-main-content-top-right-account" href="/_CyberCorePage/Account_Page/html/page.html"></a>
+                                </div>
+                            </div>
+                            <div class="header-secondary-main-content-bottom">
+                                <div class="header-secondary-main-content-bottom-search">
+                                    <div class="header-secondary-main-content-bottom-search-icon"></div>
+                                    <input class="header-secondary-main-content-bottom-search-input" type="text" placeholder="Nhập tên sản phẩm, loại sản phẩm, thương hiệu...">
+                                    <div class="header-secondary-main-content-bottom-search-text">Tìm kiếm</div>
+                                </div>
+                                <div class="header-secondary-main-content-bottom-button"></div>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+            <div id="navigation-secondary">
+                <a class="navigation-secondary-header" href="/_CyberCorePage/Product_Group_Page/html/page.html">SẢN PHẨM</a>
+                <br>
+                <a class="navigation-secondary-text" href="/_CyberCorePage/Product_Outstanding_Page/html/page.html">↣ Nổi bật</a>
+                <br>
+                <a class="navigation-secondary-text" href="/_CyberCorePage/Product_Group_Page/html/page.html">↣ Linh kiện chủ động</a>
+                <a class="navigation-secondary-text" href="/_CyberCorePage/Product_Group_Page/html/page.html">↣ Linh kiện thụ động</a>
+                <a class="navigation-secondary-text" href="/_CyberCorePage/Product_Group_Page/html/page.html">↣ Cổng kết nối</a>
+                <a class="navigation-secondary-text" href="/_CyberCorePage/Product_Group_Page/html/page.html">↣ Mạch điện - Module</a>
+                <br>
+                <a class="navigation-secondary-text" href="/_CyberCorePage/Product_Brand_Page/html/page.html">↣ Thương hiệu</a>
+            </div>
+            <div id="sup-header"></div>
+
+            <div id="content">
+                <main class="container mx-auto px-4 py-6">
+                    <div class="grid grid-cols-1 lg:grid-cols-[250px_1fr] gap-8">
+            
+                        <aside class="space-y-8 p-4 bg-gray-50 rounded-lg border border-gray-200">
+            
+                            <div id="category-filter-section" class="space-y-3">
+                                <h2 class="text-lg font-bold text-itc-blue border-b border-gray-200 pb-2">DANH MỤC SẢN PHẨM</h2>
+                                <ul class="space-y-2 text-sm" id="category-list">
+                                    </ul>
+                            </div>
+            
+                            <div class="space-y-3">
+                                <h2 class="text-lg font-bold text-itc-blue border-b border-gray-200 pb-2">LỌC THEO GIÁ</h2>
+                                <div class="space-y-2 text-sm" onchange="filterProducts()">
+                                    <label class="flex items-center space-x-2 text-gray-600 hover:text-[#1d2449] cursor-pointer">
+                                        <input type="radio" name="price-range" value="all" checked class="text-itc-blue focus:ring-itc-blue/50">
+                                        <span>Tất cả</span>
+                                    </label>
+                                    <label class="flex items-center space-x-2 text-gray-600 hover:text-[#1d2449] cursor-pointer">
+                                        <input type="radio" name="price-range" value="0-20000" class="text-itc-blue focus:ring-itc-blue/50">
+                                        <span>Dưới 20.000đ</span>
+                                    </label>
+                                    <label class="flex items-center space-x-2 text-gray-600 hover:text-[#1d2449] cursor-pointer">
+                                        <input type="radio" name="price-range" value="20000-50000" class="text-itc-blue focus:ring-itc-blue/50">
+                                        <span>20.000đ - 50.000đ</span>
+                                    </label>
+                                    <label class="flex items-center space-x-2 text-gray-600 hover:text-[#1d2449] cursor-pointer">
+                                        <input type="radio" name="price-range" value="50000-100000" class="text-itc-blue focus:ring-itc-blue/50">
+                                        <span>50.000đ - 100.000đ</span>
+                                    </label>
+                                    <label class="flex items-center space-x-2 text-gray-600 hover:text-[#1d2449] cursor-pointer">
+                                        <input type="radio" name="price-range" value="100000+" class="text-itc-blue focus:ring-itc-blue/50">
+                                        <span>Trên 100.000đ</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="space-y-3">
+                                <h2 class="text-lg font-bold text-itc-blue border-b border-gray-200 pb-2">TÌNH TRẠNG KHO</h2>
+                                <div class="space-y-2 text-sm" onchange="filterProducts()">
+                                    <label class="flex items-center space-x-2 text-gray-600 hover:text-[#1d2449] cursor-pointer">
+                                        <input type="checkbox" id="stock-available" value="true" checked class="rounded text-itc-blue focus:ring-itc-blue/50">
+                                        <span>Còn hàng</span>
+                                    </label>
+                                    <label class="flex items-center space-x-2 text-gray-600 hover:text-[#1d2449] cursor-pointer">
+                                        <input type="checkbox" id="stock-unavailable" value="false" class="rounded text-itc-blue focus:ring-itc-blue/50">
+                                        <span>Hết hàng</span>
+                                    </label>
+                                </div>
+                            </div>
+            
+                        </aside>
+            
+                        <div class="space-y-6">
+                            
+                            <!--
+                            <div class="text-sm text-gray-500">
+                                <a href="#" class="hover:text-itc-blue">ITC</a> /
+                                <a href="#" class="hover:text-itc-blue">Sản phẩm</a> /
+                                <span class="text-[#1d2449]">Tất cả</span>
+                            </div>
+                            -->
+            
+                            <h1 class="text-3xl font-bold text-[#1d2449]">Sản phẩm Công nghệ</h1>
+                            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center space-y-3 sm:space-y-0 text-sm">
+                                <div class="text-gray-600">
+                                    Hiển thị <span id="product-count" class="text-[#1d2449] font-semibold">0</span> sản phẩm
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <label for="sort-by" class="text-gray-600">Sắp xếp:</label>
+                                    <select id="sort-by" onchange="filterProducts()" class="bg-white border border-gray-300 rounded px-3 py-1 text-[#1d2449] focus:outline-none focus:ring-2 focus:ring-itc-blue/50">
+                                        <option value="newest">Mới nhất</option>
+                                        <option value="price-asc">Giá tăng dần</option>
+                                        <option value="price-desc">Giá giảm dần</option>
+                                        <option value="name-asc">Tên (A-Z)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+                                </div>
+            
+                        </div>
+            
+                    </div>
+                </main>
+                <div id="cartModal" class="fixed inset-0 bg-black bg-opacity-75 hidden flex items-center justify-center p-4 z-50">
+                    <div class="bg-white p-6 rounded-lg w-full max-w-lg text-[#1d2449] shadow-xl max-h-[90vh] overflow-y-auto">
+                        <h3 class="text-2xl font-bold mb-4 text-itc-blue border-b border-gray-200 pb-2">Giỏ Hàng Của Bạn</h3>
+            
+                        <div id="cart-content" class="space-y-4">
+                            </div>
+            
+                        <div class="mt-6 pt-4 border-t border-gray-200">
+                            <p class="text-lg font-bold text-right">Tổng cộng: <span id="cart-total" class="text-itc-blue">0đ</span></p>
+                        </div>
+            
+                        <div class="mt-6 flex justify-between space-x-3">
+                            <button onclick="clearCart()" class="bg-gray-200 text-[#1d2449] font-bold py-2 px-4 rounded hover:bg-gray-300 transition-colors text-sm">Xóa Giỏ Hàng</button>
+                            <button onclick="closeModal('cartModal')" class="bg-itc-blue text-white font-bold py-2 px-4 rounded hover:bg-itc-blue/80 transition-colors text-sm">Tiếp Tục Mua Hàng</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="footer">
+                    <div class="footer-top"></div>
+                    <div class="footer-content">
+                        <div class="footer-content-left">
+                            <div class="footer-content-left-main">
+                                <div class="footer-content-left-main-logo1"></div>
+                                <div class="footer-content-left-main-logo2"></div>
+                                <div class="footer-content-left-main-media">
+                                    <a class="footer-content-left-main-media-all">
+                                        <img src="/_image/footer/logo_media_pay/youtube.png" alt="Youtube">
+                                    </a>
+                                    <a class="footer-content-left-main-media-all">
+                                        <img src="/_image/footer/logo_media_pay/facebook.png" alt="Facebook">
+                                    </a>
+                                    <a class="footer-content-left-main-media-all">
+                                        <img src="/_image/footer/logo_media_pay/x.png" alt="X">
+                                    </a>
+                                    <a class="footer-content-left-main-media-all">
+                                        <img src="/_image/footer/logo_media_pay/linkedin.png" alt="Linkedin">
+                                    </a>
+                                </div>
+                                <div class="footer-content-left-main-line"></div>
+                                <div class="footer-content-left-main-text">
+                                    <div class="footer-content-left-main-text-header">CyberCore</div>
+                                    <div class="footer-content-left-main-text-phone">
+                                        <div class="footer-content-left-main-text-phone-icon"></div>
+                                        <div class="footer-content-left-main-text-phone-text">0288899999</div>
+                                    </div>
+                                    <div class="footer-content-left-main-text-email">
+                                        <div class="footer-content-left-main-text-email-icon"></div>
+                                        <div class="footer-content-left-main-text-email-text">itc.cybercore@gmail.com</div>
+                                    </div>
+                                    <div class="footer-content-left-main-text-location">
+                                        <div class="footer-content-left-main-text-location-line1">
+                                            <div class="footer-content-left-main-text-location-line1-icon"></div>
+                                            <div class="footer-content-left-main-text-location-line1-text">Văn phòng TP. Hà Nội:</div>
+                                        </div>
+                                        <div class="footer-content-left-main-text-location-line2">Centre Point - 219 Trung Kính, Phường Yên Hoà, Cầu Giấy, Hà Nội</div>
+                                    </div>
+                                    <div class="footer-content-left-main-text-location">
+                                        <div class="footer-content-left-main-text-location-line1">
+                                            <div class="footer-content-left-main-text-location-line1-icon"></div>
+                                            <div class="footer-content-left-main-text-location-line1-text">Văn phòng TP. Hồ Chí Minh:</div>
+                                        </div>
+                                        <div class="footer-content-left-main-text-location-line2">Saigon Centre - 65 Lê Lợi, Phường Sài Gòn, Quận 1, Hồ Chí Minh</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="footer-content-center">
+                            <div class="footer-content-center-row1">
+                                <div class="footer-content-center-row1-left">
+                                    <div class="footer-content-center-row1-left-header">THÔNG TIN</div>
+                                    <a class="footer-content-center-row1-left-line">Giới thiệu</a>
+                                    <a class="footer-content-center-row1-left-line" href="/_CyberCorePage/Product_Group_Page/html/page.html">Sản phẩm</a>
+                                    <a class="footer-content-center-row1-left-line">Tin tức & Bài viết</a>
+                                    <a class="footer-content-center-row1-left-line">Tuyển dụng</a>
+                                    <a class="footer-content-center-row1-left-line">Hợp tác phân phối</a>
+                                </div>
+                                <div class="footer-content-center-row1-right">
+                                    <div class="footer-content-center-row1-right-header">HỖ TRỢ KHÁCH HÀNG</div>
+                                    <a class="footer-content-center-row1-right-line">Ưu đãi doanh nghiệp</a>
+                                    <a class="footer-content-center-row1-right-line">Hướng dẫn mua hàng online</a>
+                                    <a class="footer-content-center-row1-right-line">Trợ giúp Khách hàng (FAQ)</a>
+                                    <a class="footer-content-center-row1-right-line">Đặt mua linh kiện điện tử</a>
+                                    <a class="footer-content-center-row1-right-line">Phương thức thanh toán</a>
+                                </div>
+                            </div>
+                            <div class="footer-content-center-row2">
+                                <div class="footer-content-center-row2-left">
+                                    <a class="footer-content-center-row2-left-confirm"></a>
+                                </div>
+                                <div class="footer-content-center-row2-right">
+                                    <div class="footer-content-center-row2-right-header">PHƯƠNG THỨC THANH TOÁN</div>
+                                    <div class="footer-content-center-row2-right-method">
+                                        <a class="footer-content-center-row2-right-method-1"></a>
+                                        <a class="footer-content-center-row2-right-method-2"></a>
+                                        <a class="footer-content-center-row2-right-method-3"></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="footer-content-right">
+                            <a class="footer-content-right-button" href="#sup-header">
+                                <div class="footer-content-right-button-text">Trở lại đầu trang</div>
+                                <div class="footer-content-right-button-icon"></div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-line"></div>
+                    <div class="footer-bottom">
+                        <a class="footer-bottom-copyright">© Website phục vụ học tập</a>
+                        <div class="footer-bottom-dot"></div>
+                        <a class="footer-bottom-privacy">Chính sách bảo mật và quyền tiêng tư</a>
+                    </div>
+            </div>
+        </div>
+
+        <!--Trong đây chỉ chứa link đến JS-->
+        <script src="/_CyberCorePage/Product_Group_Page/js/header_navigation_secondary.js"></script>
+        <script src="/_CyberCorePage/Product_Group_Page/js/content.js"></script>
+        <!---------------------------------->
+    </body>
+</html>

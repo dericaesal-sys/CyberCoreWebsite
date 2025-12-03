@@ -1,0 +1,19 @@
+/*Trong file này chứa toàn bộ code CSS liên quan đến phần làm*/
+
+/*--->>> [Content] |--------------------------------*/
+
+    /*-id-------------------------------------------*/
+    #content {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        background-color: #ffffff; /* Màu nền trắng */
+        color: #1d2449;
+    }
+    /*----------------------------------------------*/
+    
+    /*-class----------------------------------------*/
+    .toggle-icon {
+        transition: transform 0.2s ease-in-out;
+    }
+    /*----------------------------------------------*/
+
+/*--------------------------------------------------*/

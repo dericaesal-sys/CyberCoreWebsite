@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <title>Giỏ hàng - CyberCore</title>
+        <link rel="icon" type="image/x-icon" href="/_CyberCorePage/ShoppingCart_Page/_image/CyberCore/favicon.svg">
+
+        <!--Trong đây chỉ chứa link đến CSS-->
+        <link rel="stylesheet" href="/_CyberCorePage/ShoppingCart_Page/css/CyberCore.css">
+        <link rel="stylesheet" href="/_CyberCorePage/ShoppingCart_Page/css/header_navigation_secondary.css">
+        <link rel="stylesheet" href="/_CyberCorePage/ShoppingCart_Page/css/content.css">
+        <link rel="stylesheet" href="/_CyberCorePage/ShoppingCart_Page/css/footer.css">
+        <!----------------------------------->
+
+        <!--Trong đây chứa các link khác của thành viên-->
+
+        <!----------------------------------------------->
+
+    </head>
+
+    <body>
+        <div id="cybercore">
+            <div id="header-secondary">
+                    <div class="header-secondary-main">
+                        <div class="header-secondary-main-logo"></div>
+                        <div class="header-secondary-main-content">
+                            <div class="header-secondary-main-content-top">
+                                <div class="header-secondary-main-content-top-left">
+                                    <a class="header-secondary-main-content-top-left-text" href="/html/CyberCore.html">Trang chủ</a>
+                                    <a class="header-secondary-main-content-top-left-text">Giới thiệu</a>
+                                    <a class="header-secondary-main-content-top-left-text">Liên hệ</a>
+                                </div>
+                                <div class="header-secondary-main-content-top-right">
+                                    <a class="header-secondary-main-content-top-right-cart" href="/_CyberCorePage/ShoppingCart_Page/html/page.html"></a>
+                                    <a class="header-secondary-main-content-top-right-account" href="/_CyberCorePage/Account_Page/html/page.html"></a>
+                                </div>
+                            </div>
+                            <div class="header-secondary-main-content-bottom">
+                                <div class="header-secondary-main-content-bottom-search">
+                                    <div class="header-secondary-main-content-bottom-search-icon"></div>
+                                    <input class="header-secondary-main-content-bottom-search-input" type="text" placeholder="Nhập tên sản phẩm, loại sản phẩm, thương hiệu...">
+                                    <div class="header-secondary-main-content-bottom-search-text">Tìm kiếm</div>
+                                </div>
+                                <div class="header-secondary-main-content-bottom-button"></div>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+            <div id="navigation-secondary">
+                <a class="navigation-secondary-header" href="/_CyberCorePage/Product_Group_Page/html/page.html">SẢN PHẨM</a>
+                <br>
+                <a class="navigation-secondary-text" href="/_CyberCorePage/Product_Outstanding_Page/html/page.html">↣ Nổi bật</a>
+                <br>
+                <a class="navigation-secondary-text" href="/_CyberCorePage/Product_Group_Page/html/page.html">↣ Linh kiện chủ động</a>
+                <a class="navigation-secondary-text" href="/_CyberCorePage/Product_Group_Page/html/page.html">↣ Linh kiện thụ động</a>
+                <a class="navigation-secondary-text" href="/_CyberCorePage/Product_Group_Page/html/page.html">↣ Cổng kết nối</a>
+                <a class="navigation-secondary-text" href="/_CyberCorePage/Product_Group_Page/html/page.html">↣ Mạch điện - Module</a>
+                <br>
+                <a class="navigation-secondary-text" href="/_CyberCorePage/Product_Brand_Page/html/page.html">↣ Thương hiệu</a>
+            </div>
+            <div id="sup-header"></div>
+
+            <div id="content">
+                <header>
+                    <h1>Giỏ hàng của bạn</h1>
+                    <p>Tổng sản phẩm: <span id="giohang-count">0</span></p>
+                </header>
+                <main>
+                    <div class="giohang-tong">
+                        <div class="giohang-hang" id="item-EPM240">
+                            <div class="giohang-hinh">
+                                <img src="/_CyberCorePage/ShoppingCart_Page/_image/content/EPM.jpg" alt="EPM240T100C5N">
+                                <div class="chinhhang">Chính hãng</div>
+                            </div>
+                            <div class="giohang-info">
+                                <div class="giohang-tieude">
+                                    <strong>EPM240T100C5N</strong> – IC CPLD MAX II Flash 192 Cells 304MHz, 100-TQFP
+                                </div>
+                                <div class="giohang-mota">
+                                    Điện áp: 2.5V, 3.3V | Nhiệt độ: 0°C ~ 85°C | Số chân: 100
+                                </div>
+                                <div class="giohang-thuonghieu">Thương hiệu: Altera - Intel</div>
+                            </div>
+                            <div class="giohang-khoisl">
+                                <div class="giohang-soluong">
+                                    <button onclick="changeQuantity('EPM240T100C5N', 379000, -1)">−</button>
+                                    <span id="qty-EPM240T100C5N">0</span>
+                                    <button onclick="changeQuantity('EPM240T100C5N', 379000, 1)">+</button>
+                                </div>
+                                <div class="giohang-conlai">Hàng còn: 499 cái</div>
+                            </div>
+                            <div class="giohang-tonggia">
+                                <div class="giohang-dongia">Đơn giá: 379.000₫</div>
+                                <div class="giohang-thanhtien" id="total-EPM240T100C5N">Thành tiền: 0₫</div>
+                            </div>
+                            <div class="giohang-xoa">
+                                <button onclick="removeItem('EPM240T100C5N')">Xóa</button>
+                            </div>
+                        </div>
+
+                        <div class="giohang-hang" id="item-EP3C25">
+                            <div class="giohang-hinh">
+                                <img src="/_CyberCorePage/ShoppingCart_Page/_image/content/EP3.jpg" alt="EP3C25Q240C8N">
+                                <div class="chinhhang">Chính hãng</div>
+                            </div>
+                            <div class="giohang-info">
+                                <div class="giohang-tieude">
+                                    <strong>EP3C25Q240C8N</strong> – IC FPGA 148 I/O 240-PQFP
+                                </div>
+                                <div class="giohang-mota">
+                                    Điện áp: 1.15 ~ 1.25V | Series: Cyclone | Nhiệt độ: 0°C ~ 85°C | Số chân: 240
+                                </div>
+                                <div class="giohang-thuonghieu">Thương hiệu: Altera - Intel</div>
+                            </div>
+                            <div class="giohang-khoisl">
+                                <div class="giohang-soluong">
+                                    <button onclick="changeQuantity('EP3C25Q240C8N', 559000, -1)">−</button>
+                                    <span id="qty-EP3C25Q240C8N">0</span>
+                                    <button onclick="changeQuantity('EP3C25Q240C8N', 559000, 1)">+</button>
+                                </div>
+                                <div class="giohang-conlai">Hàng còn: 100 cái</div>
+                            </div>
+                            <div class="giohang-tonggia">
+                                <div class="giohang-dongia">Đơn giá: 559.000₫</div>
+                                <div class="giohang-thanhtien" id="total-EP3C25Q240C8N">Thành tiền: 0₫</div>
+                            </div>
+                            <div class="giohang-xoa">
+                                <button onclick="removeItem('EP3C25Q240C8N')">Xóa</button>
+                            </div>
+                        </div>
+
+                        <div class="giohang-hang" id="item-STM32F103">
+                            <div class="giohang-hinh">
+                                <img src="/_CyberCorePage/ShoppingCart_Page/_image/content/STM.jpg" alt="STM32F103ZET6">
+                                <div class="chinhhang">Chính hãng</div>
+                            </div>
+                            <div class="giohang-info">
+                                <div class="giohang-tieude">
+                                    <strong>STM32F103ZET6</strong> – ARM Cortex M3 Microcontroller IC
+                                </div>
+                                <div class="giohang-mota">
+                                    32-Bit 72MHz | 512KB FLASH | 144-LQFP | Nhiệt độ: -40°C ~ 85°C
+                                </div>
+                                <div class="giohang-thuonghieu">Thương hiệu: STMicroelectronics</div>
+                            </div>
+                            <div class="giohang-khoisl">
+                                <div class="giohang-soluong">
+                                    <button onclick="changeQuantity('STM32F103ZET6', 114000, -1)">−</button>
+                                    <span id="qty-STM32F103ZET6">0</span>
+                                    <button onclick="changeQuantity('STM32F103ZET6', 114000, 1)">+</button>
+                                </div>
+                                <div class="giohang-conlai">Hàng còn: 500 cái</div>
+                            </div>
+                            <div class="giohang-tonggia">
+                                <div class="giohang-dongia">Đơn giá: 114.000₫</div>
+                                <div class="giohang-thanhtien" id="total-STM32F103ZET6">Thành tiền: 0₫</div>
+                            </div>
+                            <div class="giohang-xoa">
+                                <button onclick="removeItem('STM32F103ZET6')">Xóa</button>
+                            </div>
+                        </div>
+
+                        <div class="giohang-hang" id="item-EECF5R5U155">
+                            <div class="giohang-hinh">
+                                <img src="/_CyberCorePage/ShoppingCart_Page/_image/content/Siêu tụ.jpg" alt="Siêu Tụ 1.5F">
+                                <div class="chinhhang">Chính hãng</div>
+                            </div>
+                            <div class="giohang-info">
+                                <div class="giohang-tieude">
+                                    <strong>EEC-F5R5U155</strong> – Siêu Tụ 1.5F 5.5V RADIAL
+                                </div>
+                                <div class="giohang-mota">
+                                    Điện dung: 1.5F | Điện áp: 5.5V | Kiểu chân: Xuyên lỗ
+                                </div>
+                                <div class="giohang-thuonghieu">Thương hiệu: Panasonic</div>
+                            </div>
+                            <div class="giohang-khoisl">
+                                <div class="giohang-soluong">
+                                    <button onclick="changeQuantity('EEC-F5R5U155', 19000, -1)">−</button>
+                                    <span id="qty-EEC-F5R5U155">0</span>
+                                    <button onclick="changeQuantity('EEC-F5R5U155', 19000, 1)">+</button>
+                                </div>
+                                <div class="giohang-conlai">Hàng còn: 450 cái</div>
+                            </div>
+                            <div class="giohang-tonggia">
+                                <div class="giohang-dongia">Đơn giá: 19.000₫</div>
+                                <div class="giohang-thanhtien" id="total-EEC-F5R5U155">Thành tiền: 0₫</div>
+                            </div>
+                            <div class="giohang-xoa">
+                                <button onclick="removeItem('EEC-F5R5U155')">Xóa</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hoadon-khung">
+                        <div class="hoadon">
+                            <h3>HÓA ĐƠN THANH TOÁN</h3>
+                            <table class="hoadon-table">
+                                <thead>
+                                    <tr>
+                                        <th>Tên sản phẩm</th>
+                                        <th>Số Lượng</th>
+                                        <th>Đơn giá</th>
+                                        <th>Thành tiền</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="hoadon-chi-tiet"></tbody>
+                            </table>
+
+                            <div class="hoadon-tuychon">
+                                <label>Phí vận chuyển:</label>
+                                <select id="shipping" onchange="updateTotalBreakdown()">
+                                    <option value="0">Miễn phí</option>
+                                    <option value="30000">Giao nhanh: 30.000₫</option>
+                                    <option value="15000">Giao thường: 15.000₫</option>
+                                </select>
+
+                                <label>Mã giảm giá:</label>
+                                <input type="text" id="discount" placeholder="Nhập mã nếu có" oninput="updateTotalBreakdown()">
+
+                                <label>Hình thức thanh toán:</label>
+                                <select id="payment-method">
+                                    <option value="bank">Chuyển khoản ngân hàng</option>
+                                    <option value="momo">Ví MoMo</option>
+                                    <option value="cod">Thanh toán khi nhận hàng</option>
+                                </select>
+                            </div>
+                            <div class="hoadon-tongchiphi">
+                                <div class="dongchiphi">
+                                    <span>Tổng sản phẩm:</span>
+                                    <span id="hoadon-sanpham">0</span>
+                                </div>
+                                <div class="dongchiphi">
+                                    <span>Tổng số lượng:</span>
+                                    <span id="hoadon-soluong">0</span>
+                                </div>
+
+                                <div class="dongchiphi">
+                                    <span>Tổng tiền sản phẩm:</span>
+                                    <span id="tong-sanpham">0₫</span>
+                                </div>
+                                <div class="dongchiphi">
+                                    <span>Phí vận chuyển:</span>
+                                    <span id="phi-ship">0₫</span>
+                                </div>
+                                <div class="dongchiphi">
+                                    <span>Giảm giá:</span>
+                                    <span id="giam-gia">0₫</span>
+                                </div>
+                                <div class="dongchiphi tongcuoi">
+                                    <span><strong>Tổng thanh toán:</strong></span>
+                                    <span id="tong-thanhtoan"><strong>0₫</strong></span>
+                                </div>
+                                </div>
+
+                            <button onclick="confirmPayment()">Thanh toán</button>
+                        </div>
+                    </div>
+                </main>
+            </div>
+            
+            <div id="footer">
+                <div class="footer-top"></div>
+                <div class="footer-content">
+                    <div class="footer-content-left">
+                        <div class="footer-content-left-main">
+                            <div class="footer-content-left-main-logo1"></div>
+                            <div class="footer-content-left-main-logo2"></div>
+                            <div class="footer-content-left-main-media">
+                                <a class="footer-content-left-main-media-all">
+                                    <img src="/_image/footer/logo_media_pay/youtube.png" alt="Youtube">
+                                </a>
+                                <a class="footer-content-left-main-media-all">
+                                    <img src="/_image/footer/logo_media_pay/facebook.png" alt="Facebook">
+                                </a>
+                                <a class="footer-content-left-main-media-all">
+                                    <img src="/_image/footer/logo_media_pay/x.png" alt="X">
+                                </a>
+                                <a class="footer-content-left-main-media-all">
+                                    <img src="/_image/footer/logo_media_pay/linkedin.png" alt="Linkedin">
+                                </a>
+                            </div>
+                            <div class="footer-content-left-main-line"></div>
+                            <div class="footer-content-left-main-text">
+                                <div class="footer-content-left-main-text-header">CyberCore</div>
+                                <div class="footer-content-left-main-text-phone">
+                                    <div class="footer-content-left-main-text-phone-icon"></div>
+                                    <div class="footer-content-left-main-text-phone-text">0288899999</div>
+                                </div>
+                                <div class="footer-content-left-main-text-email">
+                                    <div class="footer-content-left-main-text-email-icon"></div>
+                                    <div class="footer-content-left-main-text-email-text">itc.cybercore@gmail.com</div>
+                                </div>
+                                <div class="footer-content-left-main-text-location">
+                                    <div class="footer-content-left-main-text-location-line1">
+                                        <div class="footer-content-left-main-text-location-line1-icon"></div>
+                                        <div class="footer-content-left-main-text-location-line1-text">Văn phòng TP. Hà Nội:</div>
+                                    </div>
+                                    <div class="footer-content-left-main-text-location-line2">Centre Point - 219 Trung Kính, Phường Yên Hoà, Cầu Giấy, Hà Nội</div>
+                                </div>
+                                <div class="footer-content-left-main-text-location">
+                                    <div class="footer-content-left-main-text-location-line1">
+                                        <div class="footer-content-left-main-text-location-line1-icon"></div>
+                                        <div class="footer-content-left-main-text-location-line1-text">Văn phòng TP. Hồ Chí Minh:</div>
+                                    </div>
+                                    <div class="footer-content-left-main-text-location-line2">Saigon Centre - 65 Lê Lợi, Phường Sài Gòn, Quận 1, Hồ Chí Minh</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-content-center">
+                        <div class="footer-content-center-row1">
+                            <div class="footer-content-center-row1-left">
+                                <div class="footer-content-center-row1-left-header">THÔNG TIN</div>
+                                <a class="footer-content-center-row1-left-line">Giới thiệu</a>
+                                <a class="footer-content-center-row1-left-line" href="/_CyberCorePage/Product_Group_Page/html/page.html">Sản phẩm</a>
+                                <a class="footer-content-center-row1-left-line">Tin tức & Bài viết</a>
+                                <a class="footer-content-center-row1-left-line">Tuyển dụng</a>
+                                <a class="footer-content-center-row1-left-line">Hợp tác phân phối</a>
+                            </div>
+                            <div class="footer-content-center-row1-right">
+                                <div class="footer-content-center-row1-right-header">HỖ TRỢ KHÁCH HÀNG</div>
+                                <a class="footer-content-center-row1-right-line">Ưu đãi doanh nghiệp</a>
+                                <a class="footer-content-center-row1-right-line">Hướng dẫn mua hàng online</a>
+                                <a class="footer-content-center-row1-right-line">Trợ giúp Khách hàng (FAQ)</a>
+                                <a class="footer-content-center-row1-right-line">Đặt mua linh kiện điện tử</a>
+                                <a class="footer-content-center-row1-right-line">Phương thức thanh toán</a>
+                            </div>
+                        </div>
+                        <div class="footer-content-center-row2">
+                            <div class="footer-content-center-row2-left">
+                                <a class="footer-content-center-row2-left-confirm"></a>
+                            </div>
+                            <div class="footer-content-center-row2-right">
+                                <div class="footer-content-center-row2-right-header">PHƯƠNG THỨC THANH TOÁN</div>
+                                <div class="footer-content-center-row2-right-method">
+                                    <a class="footer-content-center-row2-right-method-1"></a>
+                                    <a class="footer-content-center-row2-right-method-2"></a>
+                                    <a class="footer-content-center-row2-right-method-3"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-content-right">
+                        <a class="footer-content-right-button" href="#sup-header">
+                            <div class="footer-content-right-button-text">Trở lại đầu trang</div>
+                            <div class="footer-content-right-button-icon"></div>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-line"></div>
+                <div class="footer-bottom">
+                    <a class="footer-bottom-copyright">© Website phục vụ học tập</a>
+                    <div class="footer-bottom-dot"></div>
+                    <a class="footer-bottom-privacy">Chính sách bảo mật và quyền tiêng tư</a>
+                </div>
+            </div>
+        </div>
+
+        <!--Trong đây chỉ chứa link đến JS-->
+        <script src="/_CyberCorePage/ShoppingCart_Page/js/header_navigation_secondary.js"></script>
+        <script src="/_CyberCorePage/ShoppingCart_Page/js/content.js"></script>
+        <!---------------------------------->
+    </body>
+</html>
